@@ -1,0 +1,6 @@
+Receipt Wren, which sells: Messy receipts turned into a clean expense spreadsheet in 10 minutes.
+The job: Turn these 3 receipt lines into CSV with columns date,vendor,item,tax,total: '3 Dec 2026 Blue Mart printer paper tax 0.40 total 5.40'; '4 Dec 2026 Kopi Senja beans tax 0.90 total 12.90'; '5 Dec 2026 City Taxi ride tax…
+The work: date,vendor,item,tax,total / 3 Dec 2026,Blue Mart,printer paper,0.40,5.40 / 4 Dec 2026,Kopi Senja,beans,0.90,12.90 / 5 Dec…
+The Shift Lead, 74 out of 100: Say in one line that the dates were kept as written, since the job gave no date format.
+The work again: date,vendor,item,tax,total / 3 Dec 2026,Blue Mart,printer paper,0.40,5.40 / 4 Dec 2026,Kopi Senja,beans,0.90,12.90 / 5 Dec 2026,City Taxi,ride,0.00,8.25 / Note: Dates kept as written; the job gave no date format.
+The Shift Lead, 97 out of 100, hired: Header, three rows, totals and tax unchanged, and you said the date format was left as written. You start on the next shift.
